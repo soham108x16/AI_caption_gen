@@ -1,7 +1,5 @@
 const { GoogleGenAI } = require("@google/genai");
 
-console.log("GEMINI_API_KEY:", process.env.GEMINI_API_KEY ? "Set" : "Not Set", "Length:", process.env.GEMINI_API_KEY ? process.env.GEMINI_API_KEY.length : 0);
-
 const ai = new GoogleGenAI({
     apiKey: process.env.GEMINI_API_KEY, 
 });
